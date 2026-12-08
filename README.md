@@ -6,10 +6,10 @@ Project ini dibuat untuk menerapkan konsep dasar algoritma dan pemrograman dalam
 
 ## 👨‍🎓 Identitas Mahasiswa
 
-- **Nama:** [Nama Lengkap]
-- **NIM:** [Nomor Induk Mahasiswa]
-- **Kelas:** [Kelas]
-- **Program Studi:** [Program Studi]
+- **Nama:** Aditia asrum
+- **NIM:** 22615019
+- **Kelas:** A
+- **Program Studi:** Sistem Teknologi dan Informasi
 - **Mata Kuliah:** Algoritma dan Pemrograman
 - **Bahasa Pemrograman:** Python 3
 
